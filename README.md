@@ -1,5 +1,11 @@
 # dotfiles
 
+## Fonts
+
+- [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
+
+## Applications
+
 ```bash
 # TypeScript
 npm install -g prettier oxfmt pino-pretty
