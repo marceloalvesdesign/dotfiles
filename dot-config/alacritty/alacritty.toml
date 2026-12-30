@@ -1,3 +1,8 @@
+[general]
+import = [
+  "~/.config/alacritty/nvim_dark.toml",
+]
+
 [font]
 size = 13.0
 
