@@ -1,5 +1,10 @@
 alias llm="llama-cli -hf ggml-org/gpt-oss-20b-GGUF"
+# LLM for old machines
+# alias llm="llama-cli -hf HuggingFaceTB/SmolLM2-360M-Instruct-GGUF"
 alias ls="ls --color=auto"
-alias vi="nvim"
-alias vim="nvim"
+
+if command -v nvim >/dev/null 2>&1; then
+  alias vi="nvim"
+  alias vim="nvim"
+fi
 

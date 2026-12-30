@@ -1,10 +1,12 @@
-# mise
-eval "$(~/.local/bin/mise activate bash)"
-
-# startship
-eval "$(~/.local/bin/starship init bash)"
+eval "$(mise activate bash)"
+eval "$(starship init bash)"
 
 set -o vi
+
+# Source aliases file if it exists
+if [ -f ~/.aliases ]; then
+  source ~/.aliases
+fi
 
 export EDITOR="vi"
 export LANG="en_US.UTF-8"

@@ -1,8 +1,8 @@
 # dotfiles
 
-```sh
+```bash
 # TypeScript
-npm install -g prettier @typescript/native-preview
+npm install -g prettier oxfmt pino-pretty
 
 # Python
 curl -LsSf https://astral.sh/uv/install.sh | sh
