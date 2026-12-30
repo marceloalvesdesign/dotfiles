@@ -1,3 +1,9 @@
 theme = "Nvim Dark"
+# theme = "Catppuccin Mocha"
 
+font-family = "JetBrainsMono NFM Regular"
+font-family-italic = "JetBrainsMono NFM Light Regular"
+font-family-bold = "JetBrainsMono NFM ExtraBold"
+font-family-bold-italic = "JetBrainsMono NFM ExtraBold Italic"
 font-size = 18
+font-thicken = false

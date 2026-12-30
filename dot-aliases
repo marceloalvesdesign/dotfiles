@@ -1,3 +1,4 @@
+alias llm="llama-cli -hf ggml-org/gpt-oss-20b-GGUF"
 alias ls="ls --color=auto"
 alias vi="nvim"
 alias vim="nvim"
