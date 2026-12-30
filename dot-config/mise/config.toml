@@ -1,4 +1,9 @@
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+
 [tools]
-java = "temurin-21"
-node = "24"
+flutter = "3.50.3"
+java = "temurin-25"
+node = "26.15.1"
+zig = "0.17.1"
 

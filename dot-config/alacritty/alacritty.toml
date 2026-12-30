@@ -1,0 +1,5 @@
+[font]
+size = 13.0
+
+[env]
+TERM = "xterm-256color"

@@ -1,0 +1,35 @@
+set nocompatible
+
+syntax enable
+colorscheme catppuccin
+
+set background=dark
+set number
+set relativenumber
+
+set hlsearch
+set incsearch
+
+set ignorecase
+set smartcase
+
+set tabstop=2
+set shiftwidth=2
+set expandtab
+
+filetype plugin on
+filetype indent on
+
+if (has("termguicolors"))
+  set termguicolors
+endif
+
+let mapleader = " "
+
+let g:markdown_fenced_languages = ["bash=sh", "c=c", "cpp=cpp", "js=javascript", "json=javascript", "rust=rust"]
+
+" @see {@link https://github.com/jpalardy/vim-slime}
+let g:slime_target = "tmux"
+
+packadd hlyank
+
