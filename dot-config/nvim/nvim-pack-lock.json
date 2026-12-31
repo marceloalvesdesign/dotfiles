@@ -1,19 +1,19 @@
 {
   "plugins": {
     "conform": {
-      "rev": "8314f4c9e205e7f30b62147069729f9a1227d8bf",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "conform.nvim": {
-      "rev": "8314f4c9e205e7f30b62147069729f9a1227d8bf",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "nvim-treesitter": {
-      "rev": "b033ab331ca0bccbd93c3c2b4f886fdfc09abec0",
+      "rev": "cd617932b93b88306d0e54dfd74b1b79e94ab17a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "vim-slime": {
-      "rev": "2792879461d3f562a3a353f83ed0dc5dc3f5bb82",
+      "rev": "375999b91aa9bd227350140d4aedc6d2ff8554ac",
       "src": "https://github.com/jpalardy/vim-slime"
     }
   }
