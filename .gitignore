@@ -3,3 +3,6 @@
 
 # vim pack plugins.
 dot-config/vim/pack
+
+# gh
+dot-config/gh
