@@ -2,9 +2,10 @@
 idiomatic_version_file_enable_tools = ["node"]
 
 [tools]
-flutter = "3.50.3"
+flutter = "3.50.4"
 java = "temurin-25"
 node = "26.15.1"
 python = "3.15.3"
+rust = "1.101.0"
 zig = "0.17.1"
 
