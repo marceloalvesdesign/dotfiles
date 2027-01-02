@@ -1,10 +1,19 @@
+[init]
+  defaultBranch = main
+
+[core]
+  editor = vim
+
+[pull]
+  rebase = true
+
 [user]
   email = marcelo.alves.design@outlook.com
   name = Marcelo Alves
 
 [credential "https://github.com"]
-	helper = 
-	helper = !~/.local/bin/gh auth git-credential
+  helper = !~/.local/bin/gh auth git-credential
+
 [credential "https://gist.github.com"]
-	helper = 
-	helper = !~.local/bin/gh auth git-credential
+  helper = !~.local/bin/gh auth git-credential
+
