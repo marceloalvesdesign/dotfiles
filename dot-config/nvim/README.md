@@ -12,6 +12,10 @@ cd lsp
 # @see {@link https://github.com/neovim/nvim-lspconfig/blob/master/lsp/gopls.lua}
 curl -fLO https://raw.githubusercontent.com/neovim/nvim-lspconfig/refs/heads/master/lsp/gopls.lua
 
+# Install the language server.
+# @see {@link https://go.dev/gopls/#installation}
+go install golang.org/x/tools/gopls@latest
+
 # Rust
 
 # @see {@link https://github.com/neovim/nvim-lspconfig/blob/master/lsp/rust_analyzer.lua}
