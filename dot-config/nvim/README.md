@@ -8,6 +8,10 @@ mkdir -p lsp
 
 cd lsp
 
+# Go
+# @see {@link https://github.com/neovim/nvim-lspconfig/blob/master/lsp/gopls.lua}
+curl -fLO https://raw.githubusercontent.com/neovim/nvim-lspconfig/refs/heads/master/lsp/gopls.lua
+
 # Rust
 
 # @see {@link https://github.com/neovim/nvim-lspconfig/blob/master/lsp/rust_analyzer.lua}
