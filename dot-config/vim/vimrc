@@ -9,6 +9,11 @@ syntax enable
 set background=dark
 colorscheme nvim_dark
 
+" Disable modelines for security
+set modelines=0
+set nomodeline
+set tags=
+
 set number
 set relativenumber
 

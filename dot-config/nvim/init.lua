@@ -86,6 +86,10 @@ vim.diagnostic.config({
   },
 })
 
+-- Disable modelines for security
+vim.opt.modeline = false
+vim.opt.tags = {}
+
 vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostic [Q]uickfix list" })
 
 vim.opt.rtp:append("/opt/homebrew/bin/fzf")
